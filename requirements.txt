@@ -1,0 +1,11 @@
+# Core dependencies
+tensorflow==2.15.0
+numpy==1.26.4
+matplotlib==3.8.2
+
+# Dataset downloader
+kagglehub==0.2.5
+
+# (Optional) untuk eksplorasi data dan notebook
+pandas==2.2.0
+jupyter==1.0.0
